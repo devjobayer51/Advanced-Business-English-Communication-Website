@@ -1,0 +1,12 @@
+@media(max-width:1024px){.grid-4{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:1fr 1fr}
+.main-nav{gap:.7rem}.main-nav a{font-size:.85rem}}
+@media(max-width:860px){
+.nav-toggle{display:block;margin-left:auto}
+.main-nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--navy);flex-direction:column;padding:1rem 4%;gap:.2rem;box-shadow:0 20px 40px rgba(0,0,0,.3)}
+.main-nav.open{display:flex}.main-nav a{padding:.65rem 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.header-actions .btn{display:none}.brand{font-size:.75rem}
+.hero-grid,.split{grid-template-columns:1fr}.hero{padding:3.2rem 0}
+.grid-3,.grid-2,.preview-grid{grid-template-columns:1fr}
+.price-card.featured{transform:none}section{padding:3rem 0}}
+@media(max-width:520px){.grid-4,.footer-grid{grid-template-columns:1fr}.hero-stats{gap:1.2rem}
+#languageSelect{max-width:112px}.player{padding:1.3rem}}

@@ -1,0 +1,6 @@
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:none}
+@keyframes floaty{0%,100%{transform:rotateY(-16deg) translateY(0)}50%{transform:rotateY(-13deg) translateY(-10px)}}
+.book-3d{animation:floaty 7s ease-in-out infinite}
+.book-3d:hover{animation:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.book-3d{animation:none}html{scroll-behavior:auto}}
